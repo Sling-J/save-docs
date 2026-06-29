@@ -1,0 +1,28 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# KazTour Frontend React Project Overview
+
+This is a Next.js-based tourism platform frontend application. The project follows a feature-based architecture with clear separation of concerns.
+
+## Key Entry Points
+- Main application entry: [app/layout.tsx](mdc:app/layout.tsx)
+- Global styles: [app/globals.css](mdc:app/globals.css)
+- Next.js configuration: [next.config.js](mdc:next.config.js)
+
+## Project Architecture
+The project follows a modular architecture with the following main directories:
+- `app/`: Next.js 13+ app directory containing routes and layouts
+- `features/`: Feature-based modules (e.g., booking, hotels, tours)
+- `entities/`: Core business entities and models
+- `shared/`: Shared utilities, components, and helpers
+- `widgets/`: Reusable UI widget components
+- `public/`: Static assets and files
+
+## Key Configuration Files
+- [tsconfig.json](mdc:tsconfig.json): TypeScript configuration
+- [package.json](mdc:package.json): Project dependencies and scripts
+- [tailwind.config.js](mdc:tailwind.config.js): Tailwind CSS configuration
+

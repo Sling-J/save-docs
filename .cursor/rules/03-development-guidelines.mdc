@@ -1,0 +1,36 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Development Guidelines
+
+## Configuration Files
+- TypeScript: [tsconfig.json](mdc:tsconfig.json)
+- ESLint: [.eslintrc.js](mdc:.eslintrc.js)
+- Prettier: [.prettierrc](mdc:.prettierrc)
+- Tailwind: [tailwind.config.js](mdc:tailwind.config.js)
+
+## Code Quality Tools
+- Commit linting: [commitlint.config.js](mdc:commitlint.config.js)
+- Git hooks: `.husky/` directory
+- Lint staged: [.lintstagedrc](mdc:.lintstagedrc)
+
+## Error Tracking
+- Sentry configuration:
+  - [sentry.client.config.ts](mdc:sentry.client.config.ts)
+  - [sentry.server.config.ts](mdc:sentry.server.config.ts)
+  - [sentry.edge.config.ts](mdc:sentry.edge.config.ts)
+
+## CI/CD
+- GitLab CI: [.gitlab-ci.yml](mdc:.gitlab-ci.yml)
+- Docker configuration in `.docker/` directory
+
+## Development Standards
+1. Use TypeScript for all new code
+2. Follow ESLint and Prettier configurations
+3. Write meaningful commit messages following commitlint rules
+4. Implement error tracking using Sentry
+5. Follow the feature-based architecture pattern
+
+6. Create files and directories in kebab-case

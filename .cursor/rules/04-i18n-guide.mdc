@@ -1,0 +1,21 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Internationalization (i18n) Guide
+
+## Structure
+- Translations are managed in the `i18n/` directory
+- Dynamic routes use `[locale]` parameter in the app directory: [app/[locale]](mdc:app/[locale])
+
+## Key Files
+- Middleware for language detection: [middleware.ts](mdc:middleware.ts)
+- i18n configuration and utilities in the `i18n/` directory
+
+## Guidelines
+1. All user-facing text should be internationalized
+2. Use the translation hooks and utilities provided
+3. Support for multiple languages through dynamic routing
+4. Follow locale-specific formatting for dates, numbers, and currencies
+

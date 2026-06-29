@@ -1,0 +1,31 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Features Directory Guide
+
+The `features/` directory contains self-contained feature modules. Each feature follows a modular architecture pattern.
+
+## Main Features
+- `booking/`: Booking management and reservation system
+- `hotels/`: Hotel listings and details
+- `tours/`: Tour packages and itineraries
+- `payment/`: Payment processing and management
+- `login/`: Authentication and user management
+- `search/`: Search functionality across the platform
+- `header/`: Main navigation and header components
+- `navbar/`: Navigation bar components
+- `tourists/`: Tourist information management
+- `lead-form/`: Lead capture and management
+- `faqSearch/`: FAQ search functionality
+- `storyly/`: Story-based content features
+
+Each feature module typically contains:
+- Components/
+- api/
+- lib/
+- types/
+- hooks/
+- utils/
+
